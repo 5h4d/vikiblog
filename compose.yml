@@ -1,0 +1,15 @@
+services:
+  php-nginx:
+    build: ./
+    restart: unless-stopped
+    configs:
+      - source: upsize.conf
+        target: /etc/nginx/conf.d/upsize.conf
+    ports:
+      - "8080:8080"
+
+configs:
+  upsize.conf:
+    content: |
+      client_max_body_size 10M;
+      client_body_buffer_size 5M;

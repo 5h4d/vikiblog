@@ -1,0 +1,4 @@
+remote_host   servac
+remote_user   bonifac
+remote_path   /home/bonifac/vikistrank
+auto_sync_up  1
